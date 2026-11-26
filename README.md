@@ -415,9 +415,7 @@ docker run -d --restart=always --log-opt max-size=10M --name rgitsync --env gith
 
 ## recolic mirror site
 
-source=<https://git.recolic.net/root/aur-autobuild-mirror>
-
-Clone the repo and setup crontab. 
+https://git.recolic.net/root/aur-autobuild-mirror
 
 ## owncast
 
