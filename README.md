@@ -95,15 +95,9 @@ The docker image is HTTP-only and contains no certificate since 20210630.
 
 new deployment or upgrade: [recolic/daily-scripts/docker-iredmail-recolic.net](https://git.recolic.net/root/daily-scripts/-/tree/master/docker-iredmail-recolic.net?ref_type=heads)
 
-mig: copy /srv/iredmail out, commit and push docker(nothing may changed).
+mig: copy /srv/iredmail , use the same docker-run.
 ```
-docker commit rmail sea.vultrcr.com/recoimg/mail.recolic.net
-docker push sea.vultrcr.com/recoimg/mail.recolic.net
-
-rsync -avz /srv/iredmail/mysql/ $newServerIp:/srv/iredmail/mysql
-rsync -avz /srv/iredmail/vmail/ $newServerIp:/srv/iredmail/vmail
-#           ------------------^-------------
-# Be caution to the slash     |
+rsync -avz /srv/iredmail/ $newServerIp:/srv/iredmail/
 ```
 
 passwd:
