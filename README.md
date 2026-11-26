@@ -93,7 +93,7 @@ The docker image is HTTP-only and contains no certificate since 20210630.
 
 ## mail.recolic.net
 
-too complicated. Refer to this article: https://recolic.net/blog/2020/10/self-build-iredmail-in-docker
+new deployment or upgrade: [recolic/daily-scripts/docker-iredmail-recolic.net](https://git.recolic.net/root/daily-scripts/-/tree/master/docker-iredmail-recolic.net?ref_type=heads)
 
 mig: copy /srv/iredmail out, commit and push docker(nothing may changed).
 ```
