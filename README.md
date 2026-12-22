@@ -17,25 +17,7 @@ Every server has `acme.sh`, `nginx.conf`, `crontab.log`, `cert.sh`, `startup.sh`
 nginx redirects HTTP traffic to correct container.  
 backup active for /srv/conf/**.
 
-## proxi-ed http port usage:
-
-|port|service|
-|-----|-----|
-|2080|gitlab|
-|3009|owncast|
-|3010|cloudreve|
-|3083|drive|
-|3091|www|
-|3092(https)|mail|
-|3093|doorlock api server|
-|3094|genpasswd api|
-|6080|WebVirtMgr(VNC-Proxy)|
-|6081|WebVirtMgr|
-|6088|Android ADB Web|
-|8448(https)|matrix.api|
-|10000|v2ray|
-
-## reserved port on all recolic servers:
+## reserved port on recolic servers:
 
 |port|service|
 |-----|-----|
@@ -47,11 +29,24 @@ backup active for /srv/conf/**.
 |1080|socks5|
 |1194|openvpn|
 |1935|RTMP stream|
+|2080|gitlab|
+|3009|owncast|
+|3010|cloudreve|
+|3083|drive|
+|3091|www|
+|3092|mail(https)|
+|3093|doorlock api server|
+|3094|genpasswd api|
 |3128|http_proxy|
 |3389|RDP|
 |4022|secondary-ssh|
 |4662-4672,4673|ed2k,torrent|
 |5700-5720|VNC|
+|6080|WebVirtMgr(VNC-Proxy)|
+|6081|WebVirtMgr|
+|6088|Android ADB Web|
+|8448|matrix.api(https)|
+|10000|v2ray|
 |10808|socks5|
 |25551|shadowsocks|
 |25554|openvpn|
@@ -62,6 +57,7 @@ backup active for /srv/conf/**.
 |25582|msauth-vm-adb|
 |25583|msauth-http-api|
 |25584|copilot-proxy-api|
+|25585|washcrack(https)|
 |30400-30429|Generic dynamic ports (use without doc)|
 |30440-30449|rsandbox reserved|
 |30450-30499|simple-vmm reserved|
