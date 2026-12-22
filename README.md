@@ -47,7 +47,7 @@ backup active for /srv/conf/**.
 |6088|Android ADB Web|
 |8448|matrix.api(https)|
 |10000|v2ray|
-|10808|socks5|
+|10800-10809|socks5|
 |25551|shadowsocks|
 |25554|openvpn|
 |25565|minecraft|
@@ -57,7 +57,8 @@ backup active for /srv/conf/**.
 |25582|msauth-vm-adb|
 |25583|msauth-http-api|
 |25584|copilot-proxy-api|
-|25585|washcrack(https)|
+|25585|copilot-proxy-https|
+|25586|washcrack(https)|
 |30400-30429|Generic dynamic ports (use without doc)|
 |30440-30449|rsandbox reserved|
 |30450-30499|simple-vmm reserved|
