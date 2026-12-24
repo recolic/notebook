@@ -25,13 +25,13 @@ backup active for /srv/conf/**.
 |80|http|
 |81|secondary-http|
 |443|https|
-|444|secondary-https|
 |1080|socks5|
 |1194|openvpn|
 |1935|RTMP stream|
-|2080|gitlab|
+|2022|secondary-ssh|
 |3009|owncast|
 |3010|cloudreve|
+|3082|gitlab|
 |3083|drive|
 |3091|www|
 |3092|mail(https)|
@@ -109,7 +109,7 @@ deploy (using /srv as datadir)
 ```
 docker run -d --restart always --log-opt max-size=10M --name rgit \
   --hostname git.recolic.net \
-  -p 20443:443 -p 2080:80 -p [::]:22:22 -p 0.0.0.0:22:22 \
+  -p 20443:443 -p 3082:80 -p [::]:22:22 -p 0.0.0.0:22:22 \
   -v /srv/gitlab/config:/etc/gitlab -v /srv/gitlab/logs:/var/log/gitlab -v /srv/gitlab/data:/var/opt/gitlab \
   gitlab/gitlab-ce:15.11.13-ce.0
 ```
