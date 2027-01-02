@@ -1,7 +1,7 @@
 1. Update copyright lines across recolic.net
 2. storage cleanup from all servers before annual backup (incl nextcloud photo archive)
 3. upgrade nextcloud / gitlab / iredmail
-4. renew all domains and VPSs
+4. renew recolic.net domain + VPS
 6. Fidelity: reset account name to value, annual summary
 6. Fidelity: rebalance assets
 7. Rotate temporary email domain (xx@tmp.recolic.cc)
